@@ -1,0 +1,50 @@
+name: Agent task
+description: A scoped task for a coding agent, with inputs, outputs, and success criteria
+title: "[Agent] "
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: The outcome you want, in one or two sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: inputs
+    attributes:
+      label: Inputs
+      description: Files, lines, and context the agent should use.
+    validations:
+      required: true
+  - type: textarea
+    id: outputs
+    attributes:
+      label: Expected outputs
+      description: What the agent should produce.
+    validations:
+      required: true
+  - type: textarea
+    id: success
+    attributes:
+      label: Success criteria
+      description: Checks a reviewer can answer with yes or no.
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of scope
+      description: What the agent must not touch.
+    validations:
+      required: true
+  - type: dropdown
+    id: autonomy
+    attributes:
+      label: Autonomy level
+      options:
+        - Plan only
+        - Implement after plan approval
+        - Implement and open a pull request
+      default: 1
+    validations:
+      required: true
