@@ -11,7 +11,7 @@
 
 - 👯 I’m looking to collaborate on **DevOps OpenSource Projects, Tech Articles**
 
-- 💬 Talk to me about **AWS, DevOps, Automation, Freelancing Opportunites, Open Source**
+- 💬 Talk to me about **AWS, DevOps, Automation, Freelancing Opportunities, Open Source**
 
 - 👨‍💻 All of my projects are available at [GitHub Repositories](https://github.com/AtiwadkarAjinkya?tab=repositories)
 
@@ -29,7 +29,7 @@
 <p align="left">
 <a href="https://linkedin.com/in/atiwadkarajinkya" target="blank"><img align="center" src="Images/linked-in-alt.svg" alt="atiwadkarajinkya" height="30" width="40" /></a>
 <a href="https://stackoverflow.com/users/5295737" target="blank"><img align="center" src="Images/stack-overflow.svg" alt="atiwadkarajinkya" height="30" width="40" /></a>
-<a href = 'https://www.github.com/atiwadkarajinkya'> <img align= 'center' src="Images/github.svg" alt="atiwadkarajinkya height="30" width="40" /></a> 
+<a href = 'https://www.github.com/atiwadkarajinkya'> <img align= 'center' src="Images/github.svg" alt="atiwadkarajinkya" height="30" width="40" /></a> 
 </p>
 
 <br>
@@ -46,58 +46,58 @@
     <td>
       <img src="Images/aws.gif" alt="aws" width="100"/> &nbsp;&nbsp;&nbsp;&nbsp;
       <img src="Images/azure.png" alt="azure" width="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
-      <img src="Images/gcp.svg" alt="azure" width="60"/>
+      <img src="Images/gcp.svg" alt="gcp" width="60"/>
     </td>
   </tr>
   <tr>
     <td> <img src = "Images/containers.gif" width = 75> </td>
     <td>
-      <img src="Images/docker.svg" alt="aws" width="65"/> &nbsp;&nbsp;&nbsp;&nbsp;
-      <img src="Images/k8s.svg" alt="azure" width="65"/>
+      <img src="Images/docker.svg" alt="docker" width="65"/> &nbsp;&nbsp;&nbsp;&nbsp;
+      <img src="Images/k8s.svg" alt="kubernetes" width="65"/>
     </td>
   </tr>
     <tr>
     <td> <img src = "Images/gears.gif" width = 75> </td>
     <td>
-      <img src="Images/ansible.svg" alt="aws" width="65"/> &nbsp;&nbsp;&nbsp;&nbsp;
-      <img src="Images/chef.svg" alt="azure" width="65"/> &nbsp;&nbsp;&nbsp;&nbsp;
-      <img src="Images/puppet.svg" alt="azure" width="150"/>
+      <img src="Images/ansible.svg" alt="ansible" width="65"/> &nbsp;&nbsp;&nbsp;&nbsp;
+      <img src="Images/chef.svg" alt="chef" width="65"/> &nbsp;&nbsp;&nbsp;&nbsp;
+      <img src="Images/puppet.svg" alt="puppet" width="150"/>
     </td>
   </tr>
   <tr>
     <td> <img src = "Images/iac.gif" width = 75> </td>
     <td>
-      <img src="Images/terraform.svg" alt="aws" width="150"/> &nbsp;&nbsp;&nbsp;&nbsp;
+      <img src="Images/terraform.svg" alt="terraform" width="150"/> &nbsp;&nbsp;&nbsp;&nbsp;
     </td>
   </tr>
   <tr>
     <td> <img src = "Images/tools.gif" width = 90> </td>
     <td>
-      <img src="Images/jenkins.svg" alt="aws" width="75"/> &nbsp;&nbsp;&nbsp;&nbsp;
-      <img src="Images/prometheusio.svg" alt="aws" width="75"/> &nbsp;&nbsp;&nbsp;&nbsp;
-      <img src="Images/grafana.svg" alt="aws" width="75"/> &nbsp;&nbsp;&nbsp;&nbsp;
-      <img src="Images/kafka.svg" alt="aws" width="75"/> &nbsp;&nbsp;&nbsp;&nbsp;
-      <img src="Images/kibana.svg" alt="aws" width="75"/> &nbsp;&nbsp;&nbsp;&nbsp;
-      <img src="Images/jira.svg" alt="aws" width="75"/> &nbsp;&nbsp;&nbsp;&nbsp;
-      <img src="Images/git.svg" alt="aws" width="75"/> &nbsp;&nbsp;&nbsp;&nbsp;          
+      <img src="Images/jenkins.svg" alt="jenkins" width="75"/> &nbsp;&nbsp;&nbsp;&nbsp;
+      <img src="Images/prometheusio.svg" alt="prometheus" width="75"/> &nbsp;&nbsp;&nbsp;&nbsp;
+      <img src="Images/grafana.svg" alt="grafana" width="75"/> &nbsp;&nbsp;&nbsp;&nbsp;
+      <img src="Images/kafka.svg" alt="kafka" width="75"/> &nbsp;&nbsp;&nbsp;&nbsp;
+      <img src="Images/kibana.svg" alt="kibana" width="75"/> &nbsp;&nbsp;&nbsp;&nbsp;
+      <img src="Images/jira.svg" alt="jira" width="75"/> &nbsp;&nbsp;&nbsp;&nbsp;
+      <img src="Images/git.svg" alt="git" width="75"/> &nbsp;&nbsp;&nbsp;&nbsp;          
     </td>
   </tr>
   <tr>
     <td> <img src = "Images/code.gif" width = 75> </td>
     <td>
-      <img src="Images/python.svg" alt="aws" width="150"/> &nbsp;&nbsp;&nbsp;&nbsp;
-      <img src="Images/golang.svg" alt="aws" width="150"/> &nbsp;&nbsp;&nbsp;&nbsp;
-      <img src="Images/shell.svg" alt="aws" width="150"/> &nbsp;&nbsp;&nbsp;&nbsp;
-      <img src="Images/java.svg" alt="aws" width="150"/> &nbsp;&nbsp;&nbsp;&nbsp;
-      <img src="Images/ruby.svg" alt="aws" width="150"/> &nbsp;&nbsp;&nbsp;&nbsp;
+      <img src="Images/python.svg" alt="python" width="150"/> &nbsp;&nbsp;&nbsp;&nbsp;
+      <img src="Images/golang.svg" alt="golang" width="150"/> &nbsp;&nbsp;&nbsp;&nbsp;
+      <img src="Images/shell.svg" alt="shell" width="150"/> &nbsp;&nbsp;&nbsp;&nbsp;
+      <img src="Images/java.svg" alt="java" width="150"/> &nbsp;&nbsp;&nbsp;&nbsp;
+      <img src="Images/ruby.svg" alt="ruby" width="150"/> &nbsp;&nbsp;&nbsp;&nbsp;
     </td>
   </tr>
     <tr>
     <td> <img src = "Images/os.gif" width = 75> </td>
     <td>
-      <img src="Images/linux.svg" alt="aws" width="75"/> &nbsp;&nbsp;&nbsp;&nbsp;
-      <img src="Images/macos.svg" alt="aws" width="75"/> &nbsp;&nbsp;&nbsp;&nbsp;
-      <img src="Images/windows.svg" alt="aws" width="75"/> &nbsp;&nbsp;&nbsp;&nbsp;
+      <img src="Images/linux.svg" alt="linux" width="75"/> &nbsp;&nbsp;&nbsp;&nbsp;
+      <img src="Images/macos.svg" alt="macos" width="75"/> &nbsp;&nbsp;&nbsp;&nbsp;
+      <img src="Images/windows.svg" alt="windows" width="75"/> &nbsp;&nbsp;&nbsp;&nbsp;
     </td>
   </tr>
 
