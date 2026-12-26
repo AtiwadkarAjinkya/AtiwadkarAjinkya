@@ -103,6 +103,8 @@ def parse_attributes(tag: str) -> tuple[dict[str, str], list[str]]:
             value = value_match.group(0) if value_match else ""
             if value.endswith("/") and position + len(value) < len(tag) and tag[position + len(value):].startswith(">"):
                 value = value[:-1]
+            if "\"" in value or "'" in value:
+                problems.append("malformed attribute quote")
             position += len(value)
             attributes[name] = unescape(value)
             continue
